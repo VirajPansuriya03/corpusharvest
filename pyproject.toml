@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corpusharvest"
+version = "0.1.0"
+description = "Polite web crawler that builds clean, deduplicated text corpora"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["beautifulsoup4>=4.12", "pymongo>=4.8", "scrapy>=2.14"]
+
+[project.optional-dependencies]
+distributed = ["scrapy-redis>=0.9"]
+dev = ["mongomock", "pytest"]
+
+[tool.setuptools]
+packages = ["corpusharvest"]
